@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-bedrock
-  version: "0.63.1"
+  version: "0.64.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_bedrock-${{ version }}.tar.gz
-  sha256: bec48d687bd96c9b07d57a74138f2f0f569be28c455b9b346d9bbeaaa8c6c26a
+  sha256: 8281ca2cc1ed1a919f93bc7830da9952b621f0ef37d0fe7757c9bfe31d497e51
 
 build:
   number: 0
